@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f6f7fb;
+  color: #222;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 100px;
+  background: linear-gradient(135deg, #fff4e3, #ffe2b3);
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.hero-left h1 {
+  font-size: 44px;
+  line-height: 1.2;
+}
+
+.hero-left h1 span {
+  color: #ff7a00;
+}
+
+.hero-left p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.hero-search {
+  display: flex;
+  margin-top: 30px;
+}
+
+.hero-search input {
+  padding: 14px;
+  width: 60%;
+  border-radius: 6px 0 0 6px;
+  border: none;
+  outline: none;
+}
+
+.hero-search button {
+  padding: 14px 25px;
+  border: none;
+  background: #ff7a00;
+  color: #fff;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 420px;
+  border-radius: 20px;
+}
+
+/* FILTER BAR */
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  padding: 25px 100px;
+  background: #fff;
+}
+
+.filter-bar button {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+
+.filter-bar button:hover {
+  background: #ff7a00;
+  color: #fff;
+}
+
+/* LISTING */
+.listing {
+  padding: 60px 100px;
+}
+
+.listing h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.restaurant-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.food-type {
+  font-size: 12px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.badge {
+  font-size: 12px;
+  background: #ff7a00;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.location {
+  font-size: 14px;
+  color: #777;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.discount {
+  color: #d32f2f;
+  font-weight: bold;
+}
